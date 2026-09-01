@@ -17,7 +17,7 @@ export default function Home() {
       <hr/>
     
       <br/>
-      <h2>software engineer • mathematician</h2>
+      <h2>digital transformation manager • mathematician</h2>
       <br/>
       <h2>web development, fractals, network science, education and the intersection of these topics</h2>
       <br/>  <hr/>
@@ -25,7 +25,8 @@ export default function Home() {
       <br/>
       <h2>Experience</h2><br/>
         <ul className="list-disc">
-        <li>Software engineer, Cognizant, Cluj-Napoca / Romania, 2021- </li>
+        <li>Digital Transformation Manager, Eplan Solar, Sfântu Gheorghe / Romania, 2026- </li>
+        <li>Software engineer, Cognizant, Cluj-Napoca / Romania, 2021-2026 </li>
         <li>Software engineer, Sensilla, Hesperange / Luxembourg, 2021 </li>
         <li>Software engineer, Gnome Design, Sfântu Gheorghe / Romania, 2016-2021 </li>
          </ul>
