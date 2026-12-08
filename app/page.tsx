@@ -17,9 +17,9 @@ export default function Home() {
       <hr/>
     
       <br/>
-      <h2>digital transformation manager • mathematician</h2>
+      <h2>business network researcher • mathematician</h2>
       <br/>
-      <h2>web development, fractals, network science, education and the intersection of these topics</h2>
+      <h2>solar industry, digitalization, web development, fractals, network science, education and the intersection of these topics</h2>
       <br/>  <hr/>
     
       <br/>
